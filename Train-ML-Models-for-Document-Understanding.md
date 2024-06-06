@@ -109,10 +109,19 @@ Pre-labeling requires the ML model to be publicly available via a URL.
 > * To use the pre-labeling feature, you must name your fields the same as in the schema that the pre-labeling model uses.
 > * To do so, you just need to import a predefined schema into Document Manager. 
 > * To set up pre-labeling, in Document Manager, navigate to settings and click the Pre-labeling tab.
+
+`Important note:` As per the latest product advances, the pre-labeling feature doesn't consume AI units unless it involves a hybrid environment where the model used resides in a different environment than the Document Manager instance (for example, cloud vs on-premises).
+
+> Pre-labeling doesn't consume AI units, unless it involves a hybrid environment.
+
+> Pre-labeling is an optional step, while labeling is mandatory
 **** 
+`Which three of the following are the main types of fields to be configured while using Document Manager?`
+* Column fields
+* Classification fields
+* Regular fields
 
 
-**** 
 **** **** 
 **** **** 
 **** **** 
