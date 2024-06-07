@@ -36,7 +36,8 @@ Welcome to the UiPath-Professional-Specialized-AI wiki!
 `Steps involved in gathering requirements `
 1. Understanding the goals of the automation project.
 2. Getting sample documents.
-3. Identifying the fields which need to be extracted.
+3. Identifying the fields which need to be extracted.(
+The data types of the fields for labeling)
 4. Deciding the approach.
 
 **** 
