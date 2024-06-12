@@ -69,8 +69,7 @@ Which of the following are typically integrated with UiPath Communications Minin
 > False
 ***
 
-**Which of the following are key business problems that Communications Mining can help solve? **
-
+`Which of the following are key business problems that Communications Mining can help solve?` 
 * Lack of understanding of processes conducted in opaque communication channels such as email 
 * High cost and inefficiency of triaging communications data 
 * Inability to effectively identify, quantify and prioritize process improvements and transformation opportunities
@@ -88,11 +87,23 @@ Which of the following are typically integrated with UiPath Communications Minin
 * It is a machine-learning platform that uses NLP technology to understand unstructured communications data 
 
 
+***
 
+`Which of the following best describes the main objective of labeling data within a dataset in UiPath Communications Mining?`
+* To create a set of training data that is as representative as possible of the dataset as a whole 
+
+
+***
 
 
 
 ***
+
+
+
+
+
+
 
 
 
