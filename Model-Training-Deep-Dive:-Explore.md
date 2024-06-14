@@ -19,6 +19,7 @@
 ### Training using 'Teach'
 
 > ‘Teach Label’ presents verbatims for which the model is most unsure whether the selected label/entity applies or not. 'Teach Label' is the most important label-specific training mode.
+> It will show you unreviewed verbatims?
 
 ### Training using 'Low Confidence'
 
